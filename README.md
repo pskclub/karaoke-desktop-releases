@@ -4,16 +4,17 @@
 
 <p align="center">
   <a href="https://github.com/pskclub/karaoke-desktop-releases/releases/latest"><img alt="ดาวน์โหลดสำหรับ Windows" src="https://img.shields.io/badge/%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A-Windows-ff8a4c?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/pskclub/karaoke-desktop-releases/releases/latest"><img alt="ดาวน์โหลดสำหรับ Mac" src="https://img.shields.io/badge/%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A-macOS-1f1f1f?style=for-the-badge&logo=apple&logoColor=white"></a>
   <br>
   <a href="https://github.com/pskclub/karaoke-desktop-releases/releases/latest"><img alt="รุ่นล่าสุด" src="https://img.shields.io/github/v/release/pskclub/karaoke-desktop-releases?label=%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%B8%E0%B8%94&color=ff8a4c&style=flat-square"></a>
 </p>
 
 <p align="center">
-  <b>Mhalong Karaoke</b> เปลี่ยนคอมพิวเตอร์ให้เป็นห้องคาราโอเกะ<br>
+  <b>Mhalong Karaoke</b> เปลี่ยนคอมพิวเตอร์ Windows ให้เป็นห้องคาราโอเกะ<br>
   เพิ่มเพลงจาก YouTube แล้วโปรแกรมแยกเสียงร้องออกและทำเนื้อเพลงให้<br>
   เปิดจอทีวีให้ทุกคนร้องตาม และให้เพื่อนเลือกเพลงกับส่งเชียร์จากมือถือ
 </p>
+
+> 🍎 **ตอนนี้ปล่อยเฉพาะ Windows** ระหว่างทำให้โปรแกรมเสถียร รุ่น Mac จะกลับมาเมื่อพร้อม
 
 ---
 
@@ -23,23 +24,23 @@
 |---|---|
 | 💻 [เครื่องที่ใช้ได้](#-เครื่องที่ใช้ได้) | 🎤 [เพิ่มเพลงและร้องเพลง](#-เพิ่มเพลงและร้องเพลง) |
 | 🪟 [ติดตั้งบน Windows](#-ติดตั้งบน-windows) | 📺 [จอทีวี](#-จอทีวี) |
-| 🍎 [ติดตั้งบน Mac](#-ติดตั้งบน-mac) | 📱 [ให้เพื่อนใช้มือถือ และส่งเชียร์](#-ให้เพื่อนใช้มือถือ-และส่งเชียร์) |
-| ✨ [ตั้งค่าครั้งแรก](#-ตั้งค่าครั้งแรก) | 🔄 [อัปเดตโปรแกรม](#-อัปเดตโปรแกรม) |
-| 🎛️ [หน้าตาโปรแกรม](#️-หน้าตาโปรแกรม) | 🐞 [รายงานปัญหา](#-รายงานปัญหา) |
+| ✨ [ตั้งค่าครั้งแรก](#-ตั้งค่าครั้งแรก) | 📱 [ให้เพื่อนใช้มือถือ และส่งเชียร์](#-ให้เพื่อนใช้มือถือ-และส่งเชียร์) |
+| 🎛️ [หน้าตาโปรแกรม](#️-หน้าตาโปรแกรม) | 🔄 [อัปเดตโปรแกรม](#-อัปเดตโปรแกรม) |
+| | 🐞 [รายงานปัญหา](#-รายงานปัญหา) |
 | | ❓ [คำถามที่พบบ่อย](#-คำถามที่พบบ่อย) |
 
 ---
 
 ## 💻 เครื่องที่ใช้ได้
 
-| | Windows | Mac |
-|---|---|---|
-| **ระบบ** | Windows 10 หรือ 11 แบบ 64 บิต | macOS 12 ขึ้นไป |
-| **ชิป** | Intel หรือ AMD | Apple Silicon (M1 ขึ้นไป) หรือ Intel |
-| **พื้นที่ว่าง** | อย่างน้อย 12 GB สำหรับชุด AI และโมเดล แล้วเผื่อที่ให้เพลง (เพลงละราว 50–100 MB) | เหมือนกัน |
-| **อินเทอร์เน็ต** | ใช้ตอนติดตั้ง ตอนเพิ่มเพลง และตอนอัปเดต | เหมือนกัน |
+| | |
+|---|---|
+| **ระบบ** | Windows 10 หรือ 11 แบบ 64 บิต |
+| **ชิป** | Intel หรือ AMD |
+| **พื้นที่ว่าง** | อย่างน้อย 12 GB สำหรับชุด AI และโมเดล แล้วเผื่อที่ให้เพลง (เพลงละราว 50–100 MB) |
+| **อินเทอร์เน็ต** | ใช้ตอนติดตั้ง ตอนเพิ่มเพลง และตอนอัปเดต |
 
-> 💡 มีการ์ดจอ NVIDIA จะเตรียมเพลงได้เร็วขึ้นมาก ไม่มีก็ใช้ได้ แค่ช้ากว่า (เพลงหนึ่งราว 5–15 นาที) บน Mac ชิป Apple Silicon ก็เร็วดี
+> 💡 มีการ์ดจอ NVIDIA จะเตรียมเพลงได้เร็วขึ้นมาก ไม่มีก็ใช้ได้ แค่ช้ากว่า (เพลงหนึ่งราว 5–15 นาที)
 
 ---
 
@@ -69,49 +70,6 @@
 </details>
 
 > มีไฟล์ `.msi` ให้ด้วย สำหรับติดตั้งผ่านระบบขององค์กร คนทั่วไปใช้ไฟล์ `.exe` ได้เลย
-
----
-
-## 🍎 ติดตั้งบน Mac
-
-1. เปิด **[หน้ารุ่นล่าสุด](https://github.com/pskclub/karaoke-desktop-releases/releases/latest)** แล้วเลื่อนลงไปที่ **Assets**
-2. เลือกไฟล์ `.dmg` ให้ตรงกับเครื่อง
-
-   | เครื่อง | ไฟล์ |
-   |---|---|
-   | Mac ชิป M1, M2, M3, M4 ขึ้นไป | ไฟล์ที่มีคำว่า **`aarch64`** |
-   | Mac ชิป Intel | ไฟล์ที่มีคำว่า **`x64`** |
-
-   ไม่แน่ใจ: กดโลโก้ Apple มุมซ้ายบน แล้วเลือก **About This Mac** ดูบรรทัด Chip หรือ Processor
-3. เปิดไฟล์ `.dmg` แล้วลากไอคอน **Mhalong Karaoke** ไปใส่โฟลเดอร์ **Applications**
-
-<details>
-<summary><b>⚠️ เปิดแล้ว Mac บอกว่าเปิดไม่ได้</b></summary>
-<br>
-
-โปรแกรมนี้ยังไม่ได้ลงทะเบียนกับ Apple Mac เลยกันไว้ก่อน ให้ทำแบบนี้ครั้งเดียว
-
-1. เปิดโฟลเดอร์ **Applications**
-2. คลิกขวาที่ **Mhalong Karaoke** แล้วเลือก **Open** (เปิด)
-3. กด **Open** อีกครั้งในหน้าต่างที่ถาม
-
-ถ้ายังเปิดไม่ได้ ไปที่ **System Settings → Privacy & Security** เลื่อนลงไปจะเห็นข้อความถึง Mhalong Karaoke ให้กด **Open Anyway**
-
-</details>
-
-<details>
-<summary><b>⚠️ ขึ้นว่า "Mhalong Karaoke is damaged and can't be opened"</b></summary>
-<br>
-
-ไม่ได้แปลว่าไฟล์เสีย เป็นวิธีที่ Mac กันโปรแกรมที่ยังไม่ได้ลงทะเบียน ให้เปิดแอป **Terminal** วางคำสั่งนี้ กด Enter แล้วเปิดโปรแกรมใหม่
-
-```
-xattr -cr "/Applications/Mhalong Karaoke.app"
-```
-
-</details>
-
-> Mac อาจถามขอใช้เครือข่ายในบ้าน ให้กด **Allow** (อนุญาต) เพื่อให้มือถือในวง Wi-Fi เดียวกันเข้าห้องได้
 
 ---
 
@@ -284,14 +242,21 @@ xattr -cr "/Applications/Mhalong Karaoke.app"
 </details>
 
 <details>
+<summary><b>มีรุ่นสำหรับ Mac ไหม</b></summary>
+<br>
+
+ตอนนี้ยังไม่มี ระหว่างนี้ปล่อยเฉพาะ Windows เพื่อให้โปรแกรมเสถียรก่อน รุ่น Mac จะกลับมาเมื่อพร้อม คนที่ติดตั้งรุ่น Mac 0.1.3 ไว้แล้ว รุ่นนั้นจะไม่ได้รับอัปเดตจนกว่ารุ่น Mac จะกลับมา
+
+</details>
+
+<details>
 <summary><b>ถอนการติดตั้งอย่างไร</b></summary>
 <br>
 
-- **Windows:** Settings → Apps หา Mhalong Karaoke แล้วกด Uninstall
-- **Mac:** ลาก Mhalong Karaoke จาก Applications ไปถังขยะ
+ไปที่ **Settings → Apps** หา Mhalong Karaoke แล้วกด **Uninstall**
 
 </details>
 
 ---
 
-<p align="center"><sub>โปรแกรมมาพร้อม <a href="https://ffmpeg.org">FFmpeg</a> รุ่น GPL จาก <a href="https://github.com/BtbN/FFmpeg-Builds">BtbN/FFmpeg-Builds</a> (Windows) และ <a href="https://deno.com">Deno</a></sub></p>
+<p align="center"><sub>โปรแกรมมาพร้อม <a href="https://ffmpeg.org">FFmpeg</a> รุ่น GPL จาก <a href="https://github.com/BtbN/FFmpeg-Builds">BtbN/FFmpeg-Builds</a> และ <a href="https://deno.com">Deno</a></sub></p>
